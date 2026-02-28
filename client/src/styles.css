@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background-color: #0f172a;
+  color: white;
+}
+
+.app {
+  max-width: 850px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.upload,
+.chat-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background-color: #3b82f6;
+  color: white;
+}
+
+.agent-output {
+  margin-top: 30px;
+}
+
+.agent-card {
+  background: linear-gradient(145deg, #1e293b, #0f172a);
+  padding: 24px;
+  border-radius: 14px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  line-height: 1.6;
+}
+
+.agent-card h3 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: #60a5fa;
+  font-size: 18px;
+}
+
+.loader {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.agent-card ul {
+  padding-left: 20px;
+}
+
+.agent-card li {
+  margin-bottom: 8px;
+}
